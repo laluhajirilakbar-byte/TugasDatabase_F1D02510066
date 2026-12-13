@@ -182,6 +182,6 @@ java -cp ".:mysql-connector-j-26.10.0.jar" LayananGUI
 
 | Keterangan | Detail |
 | :--- | :--- |
-| **Nama** | [Isi Nama Anda] |
-| **NIM** | [Isi NIM Anda] |
-| **Mata Kuliah** | Pemrograman Berorientasi Objek (GUI & Threads) |
+| **Nama** | [Lalu Hajiril Akbar] |
+| **NIM** | [F1D02510066] |
+| **Mata Kuliah** | Pemrograman Berorientasi Objek|
